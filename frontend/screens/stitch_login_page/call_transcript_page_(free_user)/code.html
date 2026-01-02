@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Call Transcript Page (Free User)</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Lexend"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="global-nav p-3 bg-white/80 dark:bg-background-dark/80 border-b border-gray-200 dark:border-gray-800">
+  <nav class="flex gap-4 justify-center text-sm">
+    <a class="text-primary font-medium" href="../login_page/code.html">Login</a>
+    <a class="text-slate-700" href="../main_dashboard_(free_user)_2/code.html">Dashboard (Free)</a>
+    <a class="text-slate-700" href="../main_dashboard_(subscribed_user)/code.html">Dashboard (Pro)</a>
+    <a class="text-slate-700" href="../call_transcript_page_(free_user)/code.html">Transcript (Free)</a>
+    <a class="text-slate-700" href="../call_transcript_page_(subscribed_user)/code.html">Transcript (Pro)</a>
+    <a class="text-slate-700" href="../subscription_page/code.html">Subscription</a>
+  </nav>
+</div>
+<div class="relative flex h-screen min-h-screen w-full flex-col group/design-root overflow-hidden">
+<div class="flex h-full w-full">
+<!-- SideNavBar -->
+<aside class="flex h-full w-64 flex-col border-r border-gray-200 dark:border-gray-800 bg-white dark:bg-background-dark p-4">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile avatar image" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDVb44TE2EtDfJwZwId9VpiEEFO3CFZ84e42aR6CxtoVbX3vtZ5P8P5G7o2Yn4MhsxjbYYeG4oM7PeALD2oYAx3xzXXOqOxHCOUADK_MSQW-IAQ0DUUsAckpbywB4OIQokSYB32ejbIkF9WPtt2tyXT-_NHL_RmwxWC0h6XGua_ByPqn0f3XxiesqesebjfHMjSLkCJ20Szqq6aFLkG5AJddAgC2_guTen2T3g8gG3tfwI93-zHL6okWbK9pJTBtpNVrcnfciqclrk");'></div>
+<div class="flex flex-col">
+<h1 class="text-gray-900 dark:text-white text-base font-medium leading-normal">John Doe</h1>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">Free User</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2 mt-4">
+<a class="flex items-center gap-3 px-3 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<p class="text-sm font-medium leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg" href="#">
+<span class="material-symbols-outlined">call</span>
+<p class="text-sm font-medium leading-normal">Calls</p>
+</a>
+  <a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/20 text-primary dark:bg-primary/30" href="../call_transcript_page/code.html">
+<span class="material-symbols-outlined fill">description</span>
+<p class="text-sm font-medium leading-normal">Transcripts</p>
+</a>
+  <a class="flex items-center gap-3 px-3 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg" href="../main_dashboard_(free_user)_2/code.html">
+<span class="material-symbols-outlined">star</span>
+<p class="text-sm font-medium leading-normal">Upgrade</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg" href="#">
+<span class="material-symbols-outlined">settings</span>
+<p class="text-sm font-medium leading-normal">Settings</p>
+</a>
+</nav>
+</div>
+<div class="mt-auto flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg" href="#">
+<span class="material-symbols-outlined">help</span>
+<p class="text-sm font-medium leading-normal">Help</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg" href="#">
+<span class="material-symbols-outlined">logout</span>
+<p class="text-sm font-medium leading-normal">Logout</p>
+</a>
+</div>
+</aside>
+<main class="flex flex-1 flex-col h-full overflow-y-auto">
+<!-- TopNavBar -->
+<header class="flex sticky top-0 items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 dark:border-gray-800 px-10 py-3 bg-white/80 dark:bg-background-dark/80 backdrop-blur-sm z-10">
+<div class="flex items-center gap-4 text-gray-900 dark:text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 4C25.7818 14.2173 33.7827 22.2182 44 24C33.7827 25.7818 25.7818 33.7827 24 44C22.2182 33.7827 14.2173 25.7818 4 24C14.2173 22.2182 22.2182 14.2173 24 4Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">VoiceLearn AI</h2>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Upgrade</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-xl">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAIa62KbDYmaSrpaWgpuQApRRm9odz5T3s-RZTw1Ev84TgTqBthNb3HxcZqeQ9rdl3Rbe1oqLoGlmwLNR5w8I6uxZgvPnuqnCbBCg7CZXO9FAF_nssWFzwJ-uU0SoO_Qq0VjFEGeZro1NanUAoDCBdT22RlJngeFhceqg-6lJLFCV0BXB1VjWNIyHVj5pS-a_9drbesNyk1laA2Xm2K5Yh4qlJVZlt2BWolSo_KifsL0_PLqTFO4GeUqNyDXmvH5kO8TOcD0w49rzs");'></div>
+</div>
+</header>
+<!-- Main Content -->
+<div class="flex-1 p-10">
+<div class="flex flex-wrap justify-between gap-3 mb-8">
+<p class="text-gray-900 dark:text-white tracking-light text-[32px] font-bold leading-tight min-w-72">Call Transcript</p>
+</div>
+<!-- EmptyState -->
+<div class="flex flex-col items-center justify-center h-[calc(100%-100px)] bg-white dark:bg-gray-900/50 rounded-lg border border-gray-200 dark:border-gray-800 p-6">
+<div class="flex flex-col items-center gap-6 text-center max-w-lg">
+<div class="flex items-center justify-center size-20 rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined !text-5xl">lock</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<p class="text-gray-900 dark:text-white text-2xl font-bold leading-tight tracking-tight">Upgrade to view transcripts</p>
+<p class="text-gray-600 dark:text-gray-300 text-base font-normal leading-normal max-w-md">
+                                    Gain access to full call transcripts, detailed feedback, and AI-powered corrections by upgrading your plan. See exactly what you said and how you can improve.
+                                </p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Upgrade Now</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

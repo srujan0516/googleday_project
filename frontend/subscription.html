@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Subscription - CallTutor</title>
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23137fec'><path d='M20 15.5c-1.25 0-2.45-.2-3.57-.57a1.02 1.02 0 0 0-1.02.24l-2.2 2.2a15.045 15.045 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1.02A11.36 11.36 0 0 1 8.5 4c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1zM19 12h2a9 9 0 0 0-9-9v2c3.87 0 7 3.13 7 7zm-4 0h2c0-2.76-2.24-5-5-5v2c1.66 0 3 1.34 3 3z'/></svg>">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet" />
+  <script src="js/theme.js"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#137fec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            "display": ["Lexend", "sans-serif"]
+          },
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+
+<body class="font-display bg-background-light dark:bg-background-dark min-h-screen">
+
+  <div class="flex flex-col min-h-screen">
+    <!-- Navigation -->
+    <header
+      class="bg-white/80 dark:bg-background-dark/80 backdrop-blur-md sticky top-0 z-50 border-b border-gray-200 dark:border-gray-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 size-10">
+            <span class="material-symbols-outlined text-2xl">phone_in_talk</span>
+          </div>
+          <h2 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-tight">CallTutor</h2>
+        </div>
+        <nav class="hidden md:flex items-center gap-6">
+          <a class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors"
+            href="dashboard.html">Dashboard</a>
+          <a class="text-primary font-semibold" href="subscription.html">Subscription</a>
+          <a class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors"
+            href="settings.html">Settings</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-5xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-12 md:py-20">
+      <div class="flex flex-col items-center gap-12">
+        <!-- Header -->
+        <div class="flex flex-col gap-4 text-center w-full max-w-3xl">
+          <p class="text-primary text-base font-bold tracking-wider uppercase">Go Unlimited</p>
+          <h1 class="text-slate-900 dark:text-white text-4xl md:text-5xl font-black leading-tight tracking-tighter">
+            Unlock Your Full Potential</h1>
+          <p class="text-slate-600 dark:text-slate-400 text-base md:text-lg font-normal leading-relaxed">Upgrade to
+            CallTutor Pro to get full access to all our premium features and accelerate your English learning journey.
+          </p>
+        </div>
+
+        <div id="subStatus"
+          class="w-full text-center px-4 py-3 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-medium">
+          Loading subscription info...
+        </div>
+
+        <!-- Pricing Grid -->
+        <div class="w-full grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12 items-start">
+          <!-- Features -->
+          <div class="lg:col-span-3 flex flex-col gap-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div
+                class="flex gap-4 rounded-xl bg-white dark:bg-slate-900 p-6 flex-col items-start border border-slate-200 dark:border-slate-800 shadow-sm">
+                <div class="flex items-center justify-center size-12 rounded-xl bg-primary/10 text-primary">
+                  <span class="material-symbols-outlined text-3xl">all_inclusive</span>
+                </div>
+                <div>
+                  <h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight mb-1">Unlimited Practice
+                  </h3>
+                  <p class="text-slate-600 dark:text-slate-400 text-sm leading-normal">Make as many calls as you want,
+                    whenever you want. Practice makes perfect.</p>
+                </div>
+              </div>
+              <div
+                class="flex gap-4 rounded-xl bg-white dark:bg-slate-900 p-6 flex-col items-start border border-slate-200 dark:border-slate-800 shadow-sm">
+                <div class="flex items-center justify-center size-12 rounded-xl bg-primary/10 text-primary">
+                  <span class="material-symbols-outlined text-3xl">article</span>
+                </div>
+                <div>
+                  <h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight mb-1">Full Transcripts</h3>
+                  <p class="text-slate-600 dark:text-slate-400 text-sm leading-normal">Get complete, AI-generated
+                    transcripts of every call to review and learn.</p>
+                </div>
+              </div>
+              <div
+                class="flex gap-4 rounded-xl bg-white dark:bg-slate-900 p-6 flex-col items-start border border-slate-200 dark:border-slate-800 shadow-sm">
+                <div class="flex items-center justify-center size-12 rounded-xl bg-primary/10 text-primary">
+                  <span class="material-symbols-outlined text-3xl">bar_chart_4_bars</span>
+                </div>
+                <div>
+                  <h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight mb-1">Learning History</h3>
+                  <p class="text-slate-600 dark:text-slate-400 text-sm leading-normal">Track your progress over time
+                    with detailed analytics and insights.</p>
+                </div>
+              </div>
+              <div
+                class="flex gap-4 rounded-xl bg-white dark:bg-slate-900 p-6 flex-col items-start border border-slate-200 dark:border-slate-800 shadow-sm">
+                <div class="flex items-center justify-center size-12 rounded-xl bg-primary/10 text-primary">
+                  <span class="material-symbols-outlined text-3xl">download_for_offline</span>
+                </div>
+                <div>
+                  <h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight mb-1">Voice & Download</h3>
+                  <p class="text-slate-600 dark:text-slate-400 text-sm leading-normal">Listen to AI responses again and
+                    download complete transcripts for offline study.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Price Card -->
+          <div class="w-full lg:col-span-2">
+            <div
+              class="flex flex-col gap-8 rounded-2xl border-2 border-primary bg-white dark:bg-slate-900 p-8 shadow-2xl shadow-primary/10">
+              <div class="text-center">
+                <h2 class="text-primary text-xl font-bold mb-4">CallTutor Pro</h2>
+                <div class="flex items-baseline justify-center gap-1 text-slate-900 dark:text-white mb-2">
+                  <span class="text-5xl font-black tracking-tight">₹30</span>
+                  <span class="text-lg font-semibold text-slate-500">/month</span>
+                </div>
+                <p class="text-sm text-slate-500">Billed monthly. Cancel anytime.</p>
+              </div>
+
+              <div class="space-y-4">
+                <button id="btnSubscribe"
+                  class="w-full py-4 rounded-xl bg-primary text-white text-lg font-bold hover:bg-primary/90 transition-all shadow-lg shadow-primary/20 transform active:scale-[0.98]"
+                  onclick="subscribe()">
+                  Subscribe Now
+                </button>
+                <div class="flex items-center justify-center gap-2 text-slate-500 dark:text-slate-400">
+                  <span class="material-symbols-outlined text-base">lock</span>
+                  <p class="text-xs">Secure 128-bit SSL encrypted payment</p>
+                </div>
+              </div>
+
+              <div class="border-t border-slate-100 dark:border-slate-800 pt-6">
+                <p class="text-sm font-bold text-slate-800 dark:text-slate-200 mb-4">Everything in Free, plus:</p>
+                <ul class="space-y-3">
+                  <li class="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-400">
+                    <span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+                    Unlimited practice calls
+                  </li>
+                  <li class="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-400">
+                    <span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+                    Full call transcripts & analysis
+                  </li>
+                  <li class="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-400">
+                    <span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+                    Complete learning history
+                  </li>
+                  <li class="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-400">
+                    <span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+                    Voice playback & Text download
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="py-8 border-t border-gray-200 dark:border-gray-800 mt-auto">
+      <div class="max-w-5xl mx-auto px-4 text-center">
+        <p class="text-slate-500 text-sm">&copy; 2024 CallTutor. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+  <script src="js/firebase.js"></script>
+  <script src="js/subscription.js"></script>
+
+</body>
+
+</html>

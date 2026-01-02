@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Call Transcript Page</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,0..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Lexend", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="global-nav p-3 bg-white/80 dark:bg-background-dark/80 border-b border-gray-200 dark:border-gray-800">
+  <nav class="flex gap-4 justify-center text-sm">
+    <a class="text-primary font-medium" href="../login_page/code.html">Login</a>
+    <a class="text-slate-700" href="../main_dashboard_(free_user)_2/code.html">Dashboard (Free)</a>
+    <a class="text-slate-700" href="../main_dashboard_(subscribed_user)/code.html">Dashboard (Pro)</a>
+    <a class="text-slate-700" href="../call_transcript_page_(free_user)/code.html">Transcript (Free)</a>
+    <a class="text-slate-700" href="../call_transcript_page_(subscribed_user)/code.html">Transcript (Pro)</a>
+    <a class="text-slate-700" href="../subscription_page/code.html">Subscription</a>
+  </nav>
+</div>
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-gray-200 dark:border-b-gray-700 px-6 sm:px-10 lg:px-20 py-4 bg-white dark:bg-background-dark sticky top-0 z-10">
+<div class="flex items-center gap-4 text-gray-900 dark:text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold tracking-tight">VoiceLearn</h2>
+</div>
+<div class="flex items-center gap-4">
+            <button class="flex min-w-[84px] items-center justify-center gap-2 overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold shadow-sm hover:bg-primary/90 transition-colors" onclick="location.href='../call_transcript_page/code.html?role=subscribed'">
+<span class="material-symbols-outlined text-base">arrow_back</span>
+<span class="truncate">Back to Calls</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar with a gradient background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAFV-SJL_rxCbqO2C4l3KASyb47rheI_KfPlZL4OyqJV2XHmxTT1kMkZQ2Y-uo4jlFWuzc7q2BENMzUVwVoBJ0v9qtEIcfm9ychQMer74C9e7HsaGTpZPT8g6TQtkpmT5NlUKPjl_n958Xjhz6EGiV5wqaDl8Z29A3lJira_z8oDRd6JMJlQxiQlGvAR6Mu0ujkZE16_BS8nU39goZIeGFADvmyfXHACd30C9EEEVSusPlAAtTYf0wDv6ZSSXOZge-0tfq98eazq2c");'></div>
+</div>
+</header>
+<main class="flex-1 w-full max-w-7xl mx-auto px-6 sm:px-10 lg:px-8 py-8">
+<div class="flex flex-col lg:flex-row gap-8">
+<div class="flex-grow lg:w-2/3">
+<div class="mb-6">
+<p class="text-gray-900 dark:text-white text-3xl sm:text-4xl font-black leading-tight tracking-[-0.033em]">Call Transcript</p>
+<p class="text-gray-500 dark:text-gray-400 text-base font-normal leading-normal mt-1">Review your conversation with the AI Teacher.</p>
+</div>
+<div class="space-y-6">
+<!-- AI Message -->
+<div class="flex items-start gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0 border border-gray-200 dark:border-gray-700" data-alt="AI teacher avatar in blue tones" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCwE6Ei28j42aDtyYacAI5vIS1e-vBGVWvNdG0FvvRrSjN5AuVjmBkMp0ChdPRUp5NGBYblOlHgY8O7W9buxAkvnOVQwuYEun1-rkwUybx_TjMaSgEDt12tWYaVUqSjCBsWbOPfOvlCs2vS32TePSE52Ae8_2m0OpxuhA1OzLfC2SfZORMXHYElUgU6VdDPpiG5aeuIlcIEq9a7Wx-iVi8XIHs4YpVFKDjB0Oef5OLFKCLvkhsL_tAst70lrYhWDtYJgaGw0Wyq0Nc");'></div>
+<div class="flex flex-col gap-2 items-start">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium">AI Teacher</p>
+<div class="flex items-center gap-3">
+<p class="text-base font-normal leading-relaxed max-w-md rounded-lg rounded-tl-none px-4 py-3 bg-white dark:bg-gray-800 text-gray-800 dark:text-gray-200 shadow-sm">
+                                            Hi there! What would you like to talk about today?
+                                        </p>
+<button class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined">play_circle</span>
+</button>
+</div>
+</div>
+</div>
+<!-- User Message -->
+<div class="flex items-start gap-3 justify-end">
+<div class="flex flex-col gap-2 items-end">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium">You</p>
+<div class="flex items-center gap-3">
+<button class="text-white/80 hover:text-white transition-colors">
+<span class="material-symbols-outlined">play_circle</span>
+</button>
+<p class="text-base font-normal leading-relaxed max-w-md rounded-lg rounded-tr-none px-4 py-3 bg-primary text-white shadow-sm">
+                                            Hello, I would like to talking about my last vacation.
+                                        </p>
+</div>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0 border border-gray-200 dark:border-gray-700" data-alt="User avatar with a gradient background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBAqtJDnIsxBFZejB2umPszrhavAhlQI_tBJ0hlxKUiaaUnEUq92s4PbXmMY7K0yzJL8prWBBUFgpB9cUDcnAZ1o1rOVCEHhg2g__Iyv3clriCH4EQi3-vqU_FYBaFZHcXORtjSfV4Fxk6JNx2zv9e6Rw2yik7CjbygF2mcNKhvV_od2jw59KcgG_usRlvwywnQ6UydVSyQ5uzsS6iiDEd02emUn9eKqL1_tpc7M600TmzTWLadQjZAmz9rUCFTycpjEk5y9yJwdgg");'></div>
+</div>
+<!-- AI Message with correction -->
+<div class="flex items-start gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0 border border-gray-200 dark:border-gray-700" data-alt="AI teacher avatar in blue tones" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD3zqrSjqgxE6J5jGbn6svpc9z9bi-2O_P7ZKDjmLaBTjAnvwqGdisQZe3b0nU6HGdtX3WXFTxTmnn1DJ3OQ1762Yq3BApYWGSwgo7WxsjODCq_FpVo71kFp5LnVtGzo60PSr0qsKvQImqWKWVe2lonSkitaCj4aC1ID8LF3fgZ35S03qwxVc93oBF4FZfqB8DD8--_8P-QTql8a2eazUtg1CAOEwMi3H2XzMclpKp1iw7TOrfHFwUiznVHml-RWTI7jNUfMHyvvAU");'></div>
+<div class="flex flex-col gap-2 items-start">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium">AI Teacher</p>
+<div class="flex items-center gap-3">
+<p class="text-base font-normal leading-relaxed max-w-md rounded-lg rounded-tl-none px-4 py-3 bg-white dark:bg-gray-800 text-gray-800 dark:text-gray-200 shadow-sm">
+                                            Great! I'd love to hear about it. Just a small tip, you can say 'I would like to <strong>talk</strong> about...'. Now, please tell me, where did you go?
+                                        </p>
+<button class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined">play_circle</span>
+</button>
+</div>
+</div>
+</div>
+<!-- User Message -->
+<div class="flex items-start gap-3 justify-end">
+<div class="flex flex-col gap-2 items-end">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium">You</p>
+<div class="flex items-center gap-3">
+<button class="text-white/80 hover:text-white transition-colors">
+<span class="material-symbols-outlined">play_circle</span>
+</button>
+<p class="text-base font-normal leading-relaxed max-w-md rounded-lg rounded-tr-none px-4 py-3 bg-primary text-white shadow-sm">
+                                            I went to Italy for two weeks. It was amazing.
+                                        </p>
+</div>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 shrink-0 border border-gray-200 dark:border-gray-700" data-alt="User avatar with a gradient background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA_f6Mwhr54AOKTYVM3rTf8MrpR2F7DATT2zbgUxs2f7YEBj8AJk19hwuLA8ZjwWl9vvP63qa0a2aGhWXsh2AJPiVOHaieKseHz90QF5_lN0A7PFEuKpIxCRivzNBpa-wRcnxCf7-ovPHmkqOERfUZnalSnChO80AxjKLvD6eB5spJVjsbFme2auni2u1ttbuLmH-GRaxWRLVfrIvhT0BT5BzU5wFFxKdDcA2OLZ_88wvIKqtQcMg0eswqE6Iqh3I2A9YZzWhu7tRE");'></div>
+</div>
+</div>
+</div>
+<aside class="w-full lg:w-1/3 lg:max-w-xs shrink-0">
+<div class="sticky top-28 space-y-6">
+<div class="border border-gray-200 dark:border-gray-700 rounded-xl bg-white dark:bg-gray-800 shadow-sm">
+<div class="p-6 border-b border-gray-200 dark:border-gray-700">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Call Details</h3>
+</div>
+<div class="p-6 grid grid-cols-[auto_1fr] gap-x-4 gap-y-5 text-sm">
+<p class="text-gray-500 dark:text-gray-400">Date</p>
+<p class="text-gray-800 dark:text-gray-200 font-medium text-right">September 26, 2023</p>
+<p class="text-gray-500 dark:text-gray-400">Time</p>
+<p class="text-gray-800 dark:text-gray-200 font-medium text-right">10:30 AM</p>
+<p class="text-gray-500 dark:text-gray-400">Duration</p>
+<p class="text-gray-800 dark:text-gray-200 font-medium text-right">15 min 22 sec</p>
+</div>
+</div>
+<div class="border border-gray-200 dark:border-gray-700 rounded-xl bg-white dark:bg-gray-800 shadow-sm">
+<div class="p-6 border-b border-gray-200 dark:border-gray-700">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Performance Summary</h3>
+</div>
+<div class="p-6 grid grid-cols-[auto_1fr] gap-x-4 gap-y-5 text-sm">
+<p class="text-gray-500 dark:text-gray-400">Fluency Score</p>
+<p class="text-primary font-bold text-right">85%</p>
+<p class="text-gray-500 dark:text-gray-400">Grammar Accuracy</p>
+<p class="text-primary font-bold text-right">92%</p>
+<p class="text-gray-500 dark:text-gray-400">New Vocabulary</p>
+<p class="text-primary font-bold text-right">5 words</p>
+</div>
+</div>
+<div class="space-y-3">
+<button class="w-full flex items-center justify-center gap-2 overflow-hidden rounded-lg h-11 px-4 bg-primary/20 text-primary text-sm font-bold hover:bg-primary/30 transition-colors">
+<span class="material-symbols-outlined text-base">download</span>
+<span>Download Transcript</span>
+</button>
+<button class="w-full flex items-center justify-center gap-2 overflow-hidden rounded-lg h-11 px-4 bg-red-500/10 text-red-600 dark:text-red-500 dark:bg-red-500/20 text-sm font-bold hover:bg-red-500/20 dark:hover:bg-red-500/30 transition-colors">
+<span class="material-symbols-outlined text-base">delete</span>
+<span>Delete Call</span>
+</button>
+</div>
+</div>
+</aside>
+</div>
+</main>
+</div>
+</div>
+</body></html>

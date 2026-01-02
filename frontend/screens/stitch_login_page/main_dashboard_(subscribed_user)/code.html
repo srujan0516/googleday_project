@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Main Dashboard (Subscribed User) - CallTutor</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="global-nav p-3 bg-white/80 dark:bg-background-dark/80 border-b border-gray-200 dark:border-gray-800">
+    <nav class="flex gap-4 justify-center text-sm">
+        <a class="text-primary font-medium" href="../login_page/code.html">Login</a>
+        <a class="text-slate-700" href="../main_dashboard_(subscribed_user)/code.html">Dashboard</a>
+        <a class="text-slate-700" href="../subscription_page/code.html">Subscription</a>
+        <a class="text-slate-700" href="../call_transcript_page/code.html?role=subscribed">Transcript</a>
+    </nav>
+</div>
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center py-5 sm:px-6 lg:px-8">
+<div class="layout-content-container flex flex-col max-w-4xl flex-1 px-4">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 pb-5 mb-10">
+<div class="flex items-center gap-3 text-slate-800 dark:text-slate-200">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 size-10">
+<span class="material-symbols-outlined text-2xl">phone_in_talk</span>
+</div>
+<h2 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">CallTutor</h2>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center gap-2 h-10 px-4 rounded-lg bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary/50">
+<span class="material-symbols-outlined text-base">add_call</span>
+<span>New Call</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 ring-2 ring-offset-2 ring-primary/50 dark:ring-offset-background-dark" data-alt="User profile avatar image" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA0_qvz1QXVIa4OfnJOAMurrUZMvL5LSwvtfLAUQH58SuM4VrvRPpJ1njbgjclw-xYln2D0kXJhymNQULlMVcbeOWxtGF1Rg_tbAf0u1Y__PCwPZtJcHM77dIITstM3tFoa46fy4I6XHbqXhVaI4Yn0HI2VFVx9A2QJaFIoHGOKTJcu-FU0DUIaftDlfCN0sk3-nrHYq_aIe83Dwvq1enmu9M-jl6Qv2HO3Bfyt2V8nnAOgHbzH967TttQNyBNcyQsQ8WVg8ORs2Mw");'></div>
+</div>
+</header>
+<main class="flex-1 space-y-10">
+<div class="flex flex-col gap-4">
+<div class="flex flex-wrap items-baseline justify-between gap-3">
+<h1 class="text-slate-900 dark:text-white text-3xl sm:text-4xl font-black leading-tight tracking-[-0.033em] min-w-72">Welcome Back!</h1>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center gap-4 text-slate-600 dark:text-slate-300">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">smartphone</span>
+<p class="text-base font-medium leading-normal">+1 (555) 123-4567</p>
+</div>
+<div class="hidden sm:block h-4 w-px bg-slate-200 dark:bg-slate-700"></div>
+<div class="flex items-center gap-3 flex-wrap">
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-emerald-500/10 dark:bg-emerald-500/20 px-3">
+<span class="material-symbols-outlined text-emerald-500 !text-sm">workspace_premium</span>
+<p class="text-emerald-500 text-sm font-medium leading-normal">Subscribed</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">event_available</span>
+<p class="text-sm font-normal leading-normal">Valid until: December 31, 2024</p>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+<div class="flex flex-col justify-between p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
+<div class="flex items-center gap-4 mb-4">
+<div class="flex items-center justify-center size-12 rounded-lg bg-primary/10 text-primary">
+<span aria-hidden="true" class="material-symbols-outlined">call</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Total Calls</p>
+</div>
+<p class="text-slate-900 dark:text-white text-4xl font-bold">24</p>
+</div>
+<div class="flex flex-col justify-between p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
+<div class="flex items-center gap-4 mb-4">
+<div class="flex items-center justify-center size-12 rounded-lg bg-primary/10 text-primary">
+<span aria-hidden="true" class="material-symbols-outlined">schedule</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Total Minutes</p>
+</div>
+<p class="text-slate-900 dark:text-white text-4xl font-bold">182</p>
+</div>
+<div class="flex flex-col justify-between p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
+<div class="flex items-center gap-4 mb-4">
+<div class="flex items-center justify-center size-12 rounded-lg bg-primary/10 text-primary">
+<span aria-hidden="true" class="material-symbols-outlined">timer</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Avg. Duration</p>
+</div>
+<p class="text-slate-900 dark:text-white text-4xl font-bold">7.5<span class="text-2xl ml-1 text-slate-400 dark:text-slate-500">min</span></p>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
+<h3 class="text-lg font-bold text-slate-900 dark:text-white mb-4">Call History</h3>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="border-b border-slate-200 dark:border-slate-800">
+<th class="p-3 text-sm font-semibold text-slate-500 dark:text-slate-400">Date</th>
+<th class="p-3 text-sm font-semibold text-slate-500 dark:text-slate-400">Duration</th>
+<th class="p-3 text-sm font-semibold text-slate-500 dark:text-slate-400 text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tr>
+<td class="p-3 text-sm text-slate-700 dark:text-slate-300">Oct 26, 2023, 4:15 PM</td>
+<td class="p-3 text-sm text-slate-700 dark:text-slate-300">12 min</td>
+<td class="p-3 text-right">
+<button class="flex items-center justify-center gap-2 h-9 px-4 rounded-lg bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary/50 ml-auto">
+<span class="material-symbols-outlined text-base">description</span>
+                                                    View Transcript
+                                                </button>
+</td>
+</tr>
+<tr>
+<td class="p-3 text-sm text-slate-700 dark:text-slate-300">Oct 25, 2023, 11:30 AM</td>
+<td class="p-3 text-sm text-slate-700 dark:text-slate-300">8 min</td>
+<td class="p-3 text-right">
+<button class="flex items-center justify-center gap-2 h-9 px-4 rounded-lg bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary/50 ml-auto">
+<span class="material-symbols-outlined text-base">description</span>
+                                                    View Transcript
+                                                </button>
+</td>
+</tr>
+<tr>
+<td class="p-3 text-sm text-slate-700 dark:text-slate-300">Oct 24, 2023, 7:02 PM</td>
+<td class="p-3 text-sm text-slate-700 dark:text-slate-300">15 min</td>
+<td class="p-3 text-right">
+<button class="flex items-center justify-center gap-2 h-9 px-4 rounded-lg bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary/50 ml-auto">
+<span class="material-symbols-outlined text-base">description</span>
+                                                    View Transcript
+                                                </button>
+</td>
+</tr>
+<tr>
+<td class="p-3 text-sm text-slate-700 dark:text-slate-300">Oct 22, 2023, 9:00 AM</td>
+<td class="p-3 text-sm text-slate-700 dark:text-slate-300">6 min</td>
+<td class="p-3 text-right">
+<button class="flex items-center justify-center gap-2 h-9 px-4 rounded-lg bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary/50 ml-auto">
+<span class="material-symbols-outlined text-base">description</span>
+                                                    View Transcript
+                                                </button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</main>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

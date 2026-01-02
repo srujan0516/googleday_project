@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Main Dashboard (Free User)</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="global-nav p-3 bg-white/80 dark:bg-background-dark/80 border-b border-gray-200 dark:border-gray-800">
+    <nav class="flex gap-4 justify-center text-sm">
+        <a class="text-primary font-medium" href="../login_page/code.html">Login</a>
+        <a class="text-slate-700" href="../main_dashboard_(free_user)_2/code.html">Dashboard</a>
+        <a class="text-slate-700" href="../subscription_page/code.html">Subscription</a>
+        <a class="text-slate-700" href="../call_transcript_page/code.html">Transcript</a>
+    </nav>
+</div>
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col w-full max-w-[960px] flex-1 px-4 sm:px-8 md:px-10">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 pb-4">
+<div class="flex items-center gap-3 text-slate-900 dark:text-white">
+<div class="text-primary size-7">
+<svg fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm-3.5-8.5l7-3.5-7-3.5v7z"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">AI Voice English Learning</h2>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white text-sm font-medium leading-normal tracking-[0.015em]">
+<span class="truncate">+1-234-567-8900</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar placeholder image" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuArurBzLdo5yJrgRsCyHdyekSwjEWEta_i1j6GWntXdwRKuDCwU3pxCfouWqGd8Y1GUw-bRzauxPYljbAgCYyO9RaVWtnz8zMCiw3dV6aPVk-mIio0_1SZs3a5--vZ6UF0piAGIZtIBQsiKn6ubA8cd5v-rbkCyZo8EZukncJjxgktTbJ7byTF4OSAV-hxanzg6ViXlsScShe3d9uzrBP9qDsLgA4VUXNLeATgYXg4wddCdJAb31XY8woETxPY_aujS7rzLPtbkKbU");'></div>
+</div>
+</header>
+<!-- PageHeading -->
+<div class="flex flex-wrap justify-between gap-3 pt-8 pb-4">
+<p class="text-slate-900 dark:text-white text-4xl font-black leading-tight tracking-[-0.033em] min-w-72">Dashboard</p>
+</div>
+<!-- Card -->
+<div class="my-4">
+<div class="flex flex-col md:flex-row items-stretch justify-between gap-6 rounded-xl bg-white dark:bg-slate-900 p-6 shadow-[0_4px_12px_rgba(0,0,0,0.05)] dark:shadow-[0_4px_12px_rgba(0,0,0,0.2)]">
+<div class="flex flex-[2_2_0px] flex-col gap-4 justify-center">
+<div class="flex flex-col gap-1">
+<p class="text-primary text-base font-bold leading-tight">Free User</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">Unlock unlimited practice and full transcripts.</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-primary text-white text-sm font-bold leading-normal w-fit">
+<span class="truncate">Upgrade Now</span>
+</button>
+</div>
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg flex-1 min-h-[120px]" data-alt="Abstract illustration of sound waves and learning icons" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCxBFurKlHhEutjQiVit8D8kor8Oqgcxqufs3f3SFjZgZ86kbVC6WDASb_8Nm2lLSjT8hFUZOCWAn4-nzvZxkdIg-VmbBcox6rd62QVL9kED6GTXUYYoJ1TeLijwtbOu1pvP3LzuvAE5utf_aLAXqNwUv_dOozU_qa2XV5XO_VctOcRFo6iblwZx1LjXBdg0A7q6WP1F7y0yzyd521MhPoGoWyYnzmO3cpU5gdspQqzbBqNL3Un9dq_xDylhfeIRu3wQ5KXqjXNias");'></div>
+</div>
+</div>
+<!-- Stats -->
+<div class="flex flex-col md:flex-row flex-wrap gap-4 my-4">
+<div class="flex min-w-[158px] flex-1 flex-col gap-4 rounded-xl p-6 bg-white dark:bg-slate-900 shadow-[0_4px_12px_rgba(0,0,0,0.05)] dark:shadow-[0_4px_12px_rgba(0,0,0,0.2)]">
+<p class="text-slate-600 dark:text-slate-400 text-base font-medium leading-normal">Daily Practice Time Remaining</p>
+<div>
+<p class="text-slate-900 dark:text-white tracking-light text-2xl font-bold leading-tight">10 / 15 minutes used</p>
+<div class="w-full bg-slate-200 dark:bg-slate-700 rounded-full h-2.5 mt-2">
+<div class="bg-primary h-2.5 rounded-full" style="width: 66%"></div>
+</div>
+</div>
+</div>
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-6 bg-white dark:bg-slate-900 shadow-[0_4px_12px_rgba(0,0,0,0.05)] dark:shadow-[0_4px_12px_rgba(0,0,0,0.2)]">
+<p class="text-slate-600 dark:text-slate-400 text-base font-medium leading-normal">Usage This Week</p>
+<p class="text-slate-900 dark:text-white tracking-light text-2xl font-bold leading-tight">Total Calls: 5, Total Minutes: 10m</p>
+</div>
+</div>
+<!-- SectionHeader -->
+<h2 class="text-slate-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] pb-3 pt-5">Recent Calls</h2>
+<!-- Call History Table -->
+<div class="overflow-x-auto my-4">
+<div class="inline-block min-w-full align-middle">
+<div class="overflow-hidden shadow ring-1 ring-black ring-opacity-5 rounded-xl">
+<table class="min-w-full divide-y divide-slate-200 dark:divide-slate-800">
+<thead class="bg-slate-50 dark:bg-slate-800">
+<tr>
+<th class="px-6 py-3 text-left text-xs font-medium text-slate-500 dark:text-slate-400 uppercase tracking-wider" scope="col">Date</th>
+<th class="px-6 py-3 text-left text-xs font-medium text-slate-500 dark:text-slate-400 uppercase tracking-wider" scope="col">Time</th>
+<th class="px-6 py-3 text-left text-xs font-medium text-slate-500 dark:text-slate-400 uppercase tracking-wider" scope="col">Duration</th>
+<th class="px-6 py-3 text-left text-xs font-medium text-slate-500 dark:text-slate-400 uppercase tracking-wider" scope="col">Transcript</th>
+</tr>
+</thead>
+<tbody class="bg-white dark:bg-slate-900 divide-y divide-slate-200 dark:divide-slate-800">
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900 dark:text-white">Oct 26, 2023</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 dark:text-slate-400">03:15 PM</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 dark:text-slate-400">2m 30s</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+<button class="flex items-center gap-2 cursor-not-allowed rounded-lg h-8 px-3 bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500 text-sm" disabled="">
+<span class="material-symbols-outlined text-base">lock</span>
+<span>View (Upgrade)</span>
+</button>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900 dark:text-white">Oct 25, 2023</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 dark:text-slate-400">11:02 AM</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 dark:text-slate-400">1m 45s</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+<button class="flex items-center gap-2 cursor-not-allowed rounded-lg h-8 px-3 bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500 text-sm" disabled="">
+<span class="material-symbols-outlined text-base">lock</span>
+<span>View (Upgrade)</span>
+</button>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900 dark:text-white">Oct 24, 2023</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 dark:text-slate-400">07:20 PM</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 dark:text-slate-400">3m 10s</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+<button class="flex items-center gap-2 cursor-not-allowed rounded-lg h-8 px-3 bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500 text-sm" disabled="">
+<span class="material-symbols-outlined text-base">lock</span>
+<span>View (Upgrade)</span>
+</button>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900 dark:text-white">Oct 23, 2023</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 dark:text-slate-400">09:05 AM</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 dark:text-slate-400">1m 15s</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+<button class="flex items-center gap-2 cursor-not-allowed rounded-lg h-8 px-3 bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500 text-sm" disabled="">
+<span class="material-symbols-outlined text-base">lock</span>
+<span>View (Upgrade)</span>
+</button>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900 dark:text-white">Oct 22, 2023</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 dark:text-slate-400">01:30 PM</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 dark:text-slate-400">1m 20s</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+<button class="flex items-center gap-2 cursor-not-allowed rounded-lg h-8 px-3 bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500 text-sm" disabled="">
+<span class="material-symbols-outlined text-base">lock</span>
+<span>View (Upgrade)</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>

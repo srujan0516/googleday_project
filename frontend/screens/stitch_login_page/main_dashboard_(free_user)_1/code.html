@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Settings Page - CallTutor</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#137fec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+            "card-light": "#ffffff",
+            "card-dark": "#18232f",
+            "border-light": "#e5e7eb",
+            "border-dark": "#2c3a47",
+          },
+          fontFamily: {
+            display: ["Lexend"],
+          },
+          borderRadius: {
+            DEFAULT: "0.25rem",
+            lg: "0.5rem",
+            xl: "0.75rem",
+            full: "9999px",
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+    }
+  </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200">
+<div class="global-nav p-3 bg-white/80 dark:bg-background-dark/80 border-b border-gray-200 dark:border-gray-800">
+  <nav class="flex gap-4 justify-center text-sm">
+    <a class="text-primary font-medium" href="../login_page/code.html">Login</a>
+    <a class="text-slate-700" href="../main_dashboard_(free_user)_2/code.html">Dashboard</a>
+    <a class="text-slate-700" href="../subscription_page/code.html">Subscription</a>
+    <a class="text-slate-700" href="../call_transcript_page/code.html">Transcript</a>
+  </nav>
+</div>
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col w-full max-w-[960px] flex-1 px-4 sm:px-8 md:px-10">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark pb-4">
+<div class="flex items-center gap-3 text-slate-900 dark:text-white">
+<div class="text-primary size-8">
+<svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3.465 18.233c.27.27.632.416.994.416s.724-.146.994-.416l2.115-2.115-1.988-1.988-2.115 2.115a1.405 1.405 0 0 0 0 1.988zM12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2zm3.621 11.207L11.5 15.328a.5.5 0 0 1-.707 0L8.672 13.207a.5.5 0 0 1 0-.707l3.75-3.75a.5.5 0 0 1 .707 0l2.122 2.12a.5.5 0 0 1 0 .708l-1.63 1.63zM20.535 5.767a1.405 1.405 0 0 0-1.988 0l-2.115 2.115 1.988 1.988 2.115-2.115c.547-.547.547-1.441 0-1.988z"></path></svg>
+</div>
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em]">CallTutor</h2>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden sm:flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white text-sm font-medium leading-normal tracking-[0.015em] gap-2">
+<span class="material-symbols-outlined text-base">phone</span>
+<span class="truncate">+1-234-567-8900</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar placeholder image" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuArurBzLdo5yJrgRsCyHdyekSwjEWEta_i1j6GWntXdwRKuDCwU3pxCfouWqGd8Y1GUw-bRzauxPYljbAgCYyO9RaVWtnz8zMCiw3dV6aPVk-mIio0_1SZs3a5--vZ6UF0piAGIZtIBQsiKn6ubA8cd5v-rbkCyZo8EZukncJjxgktTbJ7byTF4OSAV-hxanzg6ViXlsScShe3d9uzrBP9qDsLgA4VUXNLeATgYXg4wddCdJAb31XY8woETxPY_aujS7rzLPtbkKbU");'></div>
+</div>
+</header>
+<div class="flex flex-wrap items-baseline justify-between gap-3 pt-8 pb-4">
+<p class="text-slate-900 dark:text-white text-4xl font-black leading-tight tracking-[-0.033em] min-w-72">Settings</p>
+</div>
+<div class="flex flex-col gap-10 mt-6">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-2xl text-primary">account_circle</span>
+<h2 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">Account Information</h2>
+</div>
+<div class="rounded-xl bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark overflow-hidden">
+<div class="p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-border-light dark:border-border-dark">
+<div>
+<h3 class="text-slate-900 dark:text-white text-base font-bold leading-normal">Phone Number</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">The number linked to your CallTutor profile.</p>
+</div>
+<div class="flex items-center gap-3 bg-slate-50 dark:bg-slate-800/50 px-3 py-2 rounded-lg border border-border-light dark:border-border-dark">
+<span class="material-symbols-outlined text-slate-400 text-xl">call</span>
+<span class="text-slate-900 dark:text-white text-base font-medium font-mono">+1-234-567-8900</span>
+</div>
+</div>
+<div class="p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<div>
+<h3 class="text-slate-900 dark:text-white text-base font-bold leading-normal">Current Plan</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">Your active subscription details.</p>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center gap-3">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 dark:bg-emerald-900/30 px-2.5 py-1 text-xs font-semibold text-emerald-700 dark:text-emerald-400 ring-1 ring-inset ring-emerald-600/20">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+</span>
+                        Active
+                      </span>
+<span class="text-slate-900 dark:text-white text-base font-bold">CallTutor Pro</span>
+</div>
+<span class="hidden sm:inline text-slate-300 dark:text-slate-600">|</span>
+<span class="text-slate-500 dark:text-slate-400 text-sm font-medium">Renews Nov 24, 2023</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-2xl text-primary">palette</span>
+<h2 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">Appearance</h2>
+</div>
+<div class="rounded-xl bg-card-light dark:bg-card-dark p-6 border border-border-light dark:border-border-dark">
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<div>
+<h3 class="text-slate-900 dark:text-white text-base font-bold leading-normal">Theme</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">Choose your preferred interface theme.</p>
+</div>
+<div class="flex items-center gap-2 rounded-lg bg-slate-100 dark:bg-slate-800 p-1">
+<button class="flex items-center justify-center gap-2 rounded-md h-9 px-4 text-sm font-medium transition-colors text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">
+<span class="material-symbols-outlined text-base !font-light">light_mode</span>
+<span>Light</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-md h-9 px-4 text-sm font-medium transition-colors bg-white dark:bg-slate-700 text-primary dark:text-white shadow-sm">
+<span class="material-symbols-outlined text-base !font-light">dark_mode</span>
+<span>Dark</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-2xl text-primary">receipt_long</span>
+<h2 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">Billing</h2>
+</div>
+<div class="rounded-xl bg-card-light dark:bg-card-dark p-6 border border-border-light dark:border-border-dark">
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<div>
+<h3 class="text-slate-900 dark:text-white text-base font-bold leading-normal">Billing History</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">View your past payments and invoices.</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white text-sm font-bold leading-normal transition-colors hover:bg-slate-200 dark:hover:bg-slate-700">
+<span class="truncate">View History</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-2xl text-primary">help</span>
+<h2 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">Help &amp; Support</h2>
+</div>
+<div class="rounded-xl bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark overflow-hidden">
+<div class="p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-border-light dark:border-border-dark">
+<div>
+<h3 class="text-slate-900 dark:text-white text-base font-bold leading-normal">Contact Support</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">Need help? Our team is available 24/7.</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white text-sm font-bold leading-normal transition-colors hover:bg-slate-200 dark:hover:bg-slate-700">
+<span class="truncate">Email Us</span>
+</button>
+</div>
+<div class="p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-border-light dark:border-border-dark">
+<div>
+<h3 class="text-slate-900 dark:text-white text-base font-bold leading-normal">FAQs</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">Find answers to common questions about CallTutor.</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white text-sm font-bold leading-normal transition-colors hover:bg-slate-200 dark:hover:bg-slate-700">
+<span class="truncate">View FAQs</span>
+</button>
+</div>
+<div class="p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<div>
+<h3 class="text-slate-900 dark:text-white text-base font-bold leading-normal">Tutorials &amp; Guides</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">Step-by-step guides to master your English learning.</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white text-sm font-bold leading-normal transition-colors hover:bg-slate-200 dark:hover:bg-slate-700">
+<span class="truncate">Read Guides</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-2xl text-red-600 dark:text-red-500">warning</span>
+<h2 class="text-red-600 dark:text-red-500 text-xl font-bold leading-tight tracking-[-0.015em]">Danger Zone</h2>
+</div>
+<div class="rounded-xl bg-card-light dark:bg-card-dark p-6 border border-red-500/30 dark:border-red-500/20">
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<div>
+<h3 class="text-slate-900 dark:text-white text-base font-bold leading-normal">Delete Account</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal max-w-lg">Permanently delete your account and all associated data. This action cannot be undone.</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-red-600 text-white text-sm font-bold leading-normal transition-colors hover:bg-red-700 active:bg-red-800">
+<span class="truncate">Delete Account</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Call Transcript - CallTutor</title>
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23137fec'><path d='M20 15.5c-1.25-0-2.45-.2-3.57-.57a1.02-1.02-0-0-0-1.02.24l-2.2-2.2a15.045-15.045-0-0-1-6.59-6.59l2.2-2.21a.96.96-0-0-0-.25-1.02A11.36-11.36-0-0-1-8.5-4c0-.55-.45-1-1-1H4c-.55-0-1-.45-1-1-0-9.39-7.61-17-17-17-.55-0-1-.45-1-1v-3.5c0-.55-.45-1-1-1zM19-12h2a9-9-0-0-0-9-9v2c3.87-0-7-3.13-7-7zm-4-0h2c0-2.76-2.24-5-5-5v2c1.66-0-3-1.34-3-3z'/></svg>">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet" />
+  <script src="js/theme.js"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#137fec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            "display": ["Lexend", "sans-serif"]
+          },
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+
+<body class="font-display bg-background-light dark:bg-background-dark min-h-screen text-slate-800 dark:text-slate-200">
+
+  <div class="flex flex-col min-h-screen">
+    <!-- Navigation -->
+    <header
+      class="bg-white/80 dark:bg-background-dark/80 backdrop-blur-md sticky top-0 z-50 border-b border-gray-200 dark:border-gray-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 size-10">
+            <span class="material-symbols-outlined text-2xl">phone_in_talk</span>
+          </div>
+          <h2 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-tight">CallTutor</h2>
+        </div>
+        <nav class="hidden md:flex items-center gap-6">
+          <a class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors"
+            href="dashboard.html">Dashboard</a>
+          <a class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors"
+            href="subscription.html">Subscription</a>
+          <a class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors"
+            href="settings.html">Settings</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-4xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-10">
+      <div class="mb-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <h1 class="text-slate-900 dark:text-white text-3xl font-black tracking-tight">Call Transcript</h1>
+          <p class="text-slate-500 dark:text-slate-400">Review your conversation with the AI Teacher.</p>
+        </div>
+        <div class="flex items-center gap-4">
+          <button id="btnDownload"
+            class="flex items-center gap-2 px-4 py-2 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 font-bold text-sm hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors">
+            <span class="material-symbols-outlined text-xl">download</span>
+            Download
+          </button>
+          <a href="dashboard.html" class="flex items-center gap-2 text-primary font-bold hover:underline">
+            <span class="material-symbols-outlined">arrow_back</span>
+            Back
+          </a>
+        </div>
+      </div>
+
+      <!-- Transcript Container -->
+      <div id="chat"
+        class="space-y-6 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 md:p-10 shadow-sm">
+        <div class="flex items-center justify-center py-20 text-slate-400">
+          <p>Loading transcript...</p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="py-8 border-t border-gray-200 dark:border-gray-800 mt-auto">
+      <div class="max-w-4xl mx-auto px-4 text-center">
+        <p class="text-slate-500 text-sm">&copy; 2024 CallTutor. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+  <!-- App JS -->
+  <script src="js/firebase.js"></script>
+  <script src="js/transcripts.js"></script>
+
+</body>
+
+</html>

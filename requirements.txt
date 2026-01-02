@@ -1,0 +1,6 @@
+flask
+twilio
+firebase-admin
+google-generativeai
+gunicorn
+python-dotenv
